@@ -1,0 +1,6 @@
+@RetoTecnicoPD_HostAddress = http://localhost:5199
+
+GET {{RetoTecnicoPD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
