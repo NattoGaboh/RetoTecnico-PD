@@ -2,7 +2,7 @@
 
 ##  Descripción del proyecto
 
-Este proyecto es una **REST API en .NET 8** para un reto técnico la gestión de libros, implementada como parte de un reto técnico.
+Este proyecto es una **REST API en .NET 8** para la gestión de libros, implementada como parte de un reto técnico.
 Incluye operaciones CRUD básicas, filtros, arquitectura en capas, pruebas unitarias y despliegue en contenedor Docker hacia Azure.
 
 ---
