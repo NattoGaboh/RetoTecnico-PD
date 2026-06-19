@@ -76,7 +76,7 @@ Status (enum)
 POST /books
 ```
 
-### 📄 Obtener todos los libros
+### Obtener todos los libros
 
 ```
 GET /books
